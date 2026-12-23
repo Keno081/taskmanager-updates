@@ -1,5 +1,5 @@
 Task-Manager-Update 1
-version 0.12.0
-groesse 2723328
-sha256 7a5a190eda5cf61951b8e3c1f19d2a8370252388b19f1e1e081052510d7f325f
-neu Die App hält sich jetzt selbst aktuell.
+version 0.13.1
+groesse 3251200
+sha256 abf28227c1653ad8a8eca13c8cd97782d4ce47d97daffde90616fa39de6130e8
+neu Bedienung mit Bildschirmleser, und große Ordner werden schneller auf blockierte Dateien geprüft.
