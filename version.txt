@@ -1,5 +1,5 @@
 Task-Manager-Update 1
-version 1.0.1
+version 1.0.2
 groesse 3316736
-sha256 46b4721922d266bc70ab4880b61643bdd6bbc48c6d322102adaeb93ff1c77164
-neu Der Hinweis unter den Temperaturen ist weg, die Übersicht ist dadurch aufgeräumter.
+sha256 65e6f97c0e41914b05fe02621edc0c0aa231049a557cda029564066486672cd3
+neu Diagramme unter „Leistung“ verschwinden nicht mehr, wenn die Maus darüberfährt
