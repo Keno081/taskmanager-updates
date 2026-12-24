@@ -1,5 +1,5 @@
 Task-Manager-Update 1
-version 0.13.1
-groesse 3251200
-sha256 abf28227c1653ad8a8eca13c8cd97782d4ce47d97daffde90616fa39de6130e8
-neu Bedienung mit Bildschirmleser, und große Ordner werden schneller auf blockierte Dateien geprüft.
+version 1.0.0
+groesse 3320320
+sha256 375484d1b1da23e26a54ab5d5a2e5da1d8b1a68ff946742abd76a701832d2aa2
+neu Neues Design mit eigener Farbe und kompakten Zeilen, weniger Rechenzeit beim Zeichnen.
