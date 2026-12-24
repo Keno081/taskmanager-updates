@@ -1,5 +1,5 @@
 Task-Manager-Update 1
-version 1.0.2
-groesse 3316736
-sha256 65e6f97c0e41914b05fe02621edc0c0aa231049a557cda029564066486672cd3
-neu Diagramme unter „Leistung“ verschwinden nicht mehr, wenn die Maus darüberfährt
+version 1.0.3
+groesse 3342336
+sha256 93398c8c82ba31961868057ba7341bdcddf662e795c7dc3f951ca1433b2c51ca
+neu Der Rückblick ist neu gestaltet: ein Satz zur Lage, ein großes Diagramm und eine Rangliste der Programme.
