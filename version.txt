@@ -1,5 +1,5 @@
 Task-Manager-Update 1
-version 1.0.0
-groesse 3320320
-sha256 375484d1b1da23e26a54ab5d5a2e5da1d8b1a68ff946742abd76a701832d2aa2
-neu Neues Design mit eigener Farbe und kompakten Zeilen, weniger Rechenzeit beim Zeichnen.
+version 1.0.1
+groesse 3316736
+sha256 46b4721922d266bc70ab4880b61643bdd6bbc48c6d322102adaeb93ff1c77164
+neu Der Hinweis unter den Temperaturen ist weg, die Übersicht ist dadurch aufgeräumter.
