@@ -1,5 +1,5 @@
 Task-Manager-Update 1
-version 1.0.3
-groesse 3342336
-sha256 93398c8c82ba31961868057ba7341bdcddf662e795c7dc3f951ca1433b2c51ca
-neu Der Rückblick ist neu gestaltet: ein Satz zur Lage, ein großes Diagramm und eine Rangliste der Programme.
+version 1.0.6
+groesse 3526144
+sha256 10fd8484c34cdd10098271048c7be9e72cd9826bfbe75854a72049c10e4150e2
+neu Der Puls im Logo läuft flüssig mit 60 Bildern pro Sekunde. Neu: fünf Sprachen, wählbar in den Einstellungen.
